@@ -1,0 +1,169 @@
+\documentclass[jou, 10pt, biblatex]{apa7}
+
+% Paket bahasa dan font standar
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx} % Font Times New Roman
+\usepackage{babel}
+\babelprovide[import, main]{indonesian}
+\usepackage{csquotes}
+\usepackage{hyperref}
+
+% Paket margin
+\usepackage{geometry}
+\geometry{top=2cm, bottom=2cm, left=2cm, right=2cm}
+
+% Paket gambar untuk dokumentasi desain
+\usepackage{graphicx}
+\usepackage{float}
+
+% Paket sitasi APA 7
+\usepackage[style=apa, backend=biber]{biblatex}
+\DeclareLanguageMapping{indonesian}{english-apa}
+\addbibresource{referensi.bib}
+
+% Menerjemahkan istilah bawaan APA 7 ke Bahasa Indonesia
+\DefineBibliographyStrings{indonesian}{
+  references = {Daftar Pustaka},
+  and = {dan},
+  andothers = {dkk\adddot}, % Ubah ke {et al\adddot} jika ingin tetap menggunakan et al.
+  in = {Dalam},
+  retrieved = {Diakses},
+  from = {dari},
+  page = {hlm\adddot},
+  pages = {hlm\adddot},
+  edition = {ed\adddot},
+  urlseen = {Diakses pada},
+}
+
+% Perbaikan 1: Gunakan \threeauthors dan \threeaffiliations untuk 3 penulis di apa6
+\title{RANCANGAN UI/UX APLIKASI Z-ABSEN}
+\shorttitle{UI/UX Z-ABSEN}
+\leftheader{UI/UX Z-ABSEN}
+\author{Azis Khoirul Setiawan, Muhammad Fathir Al Faruq, Nazala Abdila}
+\affiliation{Universitas Islam Negeri Salatiga}
+% Perbaikan 2: Hindari baris kosong dan \par di dalam \abstract, gunakan \newline
+\abstract{
+\vspace{-0.4cm}
+\begin{center}
+\textbf{Abstrak}
+\end{center}
+\vspace{-0.3cm}
+Proses absensi manual di lingkungan kerja masih menimbulkan kendala seperti pencatatan yang memakan waktu, risiko kesalahan data, dan sulitnya mengakses riwayat kehadiran. Penelitian ini bertujuan merancang UI/UX aplikasi Z-ABSEN sebagai alternatif absensi digital yang efektif, intuitif, dan mudah digunakan. Perancangan berangkat dari kajian literatur mengenai UI sebagai pengolahan tampilan visual dan UX sebagai pengalaman pengguna dalam berinteraksi dengan produk, dalam konteks kebutuhan absensi karyawan Zieda. Metode perancangan dilakukan secara bertahap: identifikasi kebutuhan melalui wawancara dengan \textit{Human Resource} Zieda, penyusunan \textit{user flow}, pembuatan \textit{wireframe low-fidelity}, desain antarmuka \textit{high-fidelity} di Figma, hingga \textit{prototype} interaktif. Kebutuhan yang diidentifikasi meliputi login akun, absensi masuk/pulang, riwayat absensi, serta pengajuan cuti/izin. Hasil rancangan berupa enam desain utama, yaitu \textit{splash screen} dan lima halaman, yakni Login, Absen, Izin, Kalender, dan Profil, yang disusun konsisten dengan \textit{user flow}. Rancangan menekankan tombol yang kontras dan informatif serta ikon yang familiar agar mudah dipahami karyawan dari berbagai usia. Keterbatasan perancangan ini terletak pada fokusnya terhadap fungsionalitas dan kemudahan UI/UX; pengembangan selanjutnya disarankan mencakup integrasi \textit{backend} dan logika aplikasi yang selaras dengan \textit{user flow}.
+
+\vspace{0.15cm}
+\noindent \textbf{Kata kunci:} UI/UX, absensi digital, Figma, prototype, user flow
+
+\vspace{0.25cm}
+
+\begin{center}
+\textbf{\textit{Abstract}}
+\end{center}
+\vspace{-0.3cm}
+Manual attendance processes in the workplace still cause problems such as time-consuming recording, data-entry errors, and difficulty accessing attendance history. This study aims to design the UI/UX of Z-ABSEN, a digital attendance application intended to be effective, intuitive, and easy to use. The design is grounded in literature on UI as the visual arrangement of an interface and UX as users' experience when interacting with a product, within the attendance needs of Zieda employees. The design process was carried out in stages: identifying needs through interviews with Zieda's \textit{Human Resource} staff, creating \textit{user flows}, developing \textit{low-fidelity wireframes}, designing \textit{high-fidelity} interfaces in Figma, and building an interactive \textit{prototype}. The identified needs include account login, clock-in/clock-out, attendance history, and leave/permission requests. The result consists of six main designs: a \textit{splash screen} and five pages: Login, Attendance, Leave, Calendar, and Profile: arranged consistently with the \textit{user flow}. The design emphasizes contrasting, informative buttons and familiar icons so that employees of different ages can use the application easily. The current design is limited to functionality and UI/UX ease of use; future development should include \textit{backend} integration and application logic aligned with the \textit{user flow}.
+
+\vspace{0.15cm}
+\noindent \textbf{\textit{Keywords:}} \textit{UI/UX, digital attendance, Figma, prototype, user flow}
+\vspace{-0.3cm}
+}
+
+
+
+
+\begin{document}
+\maketitle
+
+\section{Pendahuluan}
+Pesatnya teknologi dan perkembangan budaya dalam berbagai aspek kehidupan manusia telah melahirkan banyak perubahan terutama pada bidang teknologi. Banyaknya aktivitas manusia sebelumnya dikerjakan dengan cara manual dan memakan banyak tenaga baik dari hewan sekalipun. Kini manusia mulai beralih dengan teknologi yang cepat dan efisien, kemudahan dalam mengakses teknologi maupun sistem yang sudah melekat dalam aktivitas sehari-hari. Salah satu aktivitas yang sering dilakukan adalah proses pencatatan kehadiran atau absensi dalam aspek dunia kerja. 
+Absensi menjadi bagian penting dalam kegiatan akademik maupun lingkungan kerja. Melalui pencatatan kehadiran, pihak terkait dapat mengetahui tingkat kedisiplinan serta memantau kehadiran dalam suatu kegiatan. Namun, proses absensi yang masih dilakukan secara manual terkadang menimbulkan beberapa kendala, seperti proses pencatatan yang membutuhkan waktu, risiko kesalahan dalam pendataan, hingga kesulitan dalam mengakses riwayat kehadiran secara praktis.
+Dari kendala demikian, pemanfaatan aplikasi berbasis digital menjadi salah satu alternatif untuk proses absensi yang lebih efektif dan mudah digunakan. Akan tetapi, sebuah aplikasi tidak hanya dituntut memiliki fungsi yang berjalan dengan baik, tetapi juga perlu memperhatikan kenyamanan pengguna ketika berinteraksi dengan sistem. Di sinilah perancangan User Interface (UI) dan User Experience (UX) memiliki peran penting.
+UI/UX  telah menjadi  aspek  yang  sangat krusial, tidak  hanya  menentukan  sebuah tampilan aplikasi, tetapi juga berpengaruh pada efektivitas  dan  efisiensi  interaksi  pengguna  dengan teknologi. Desain UI yang baik harus menarik, dan mudah  untuk  digunakan, sementara UX memastikan  bahwa  pengalaman  pengguna  berjalan dengan  lancar,  nyaman,  serta  memenuhi  keinginan agar  sesuai  ekspektasi \cite{hanafi2025perancangan}.  Sehingga,  perancangan UI/UX  yang  optimal  sangat  diperlukan  agar  aplikasi dan  situs  web  dapat  memberikan  manfaat  dan hasil yang maksimal bagi pengguna.
+Berdasarkan hal tersebut, dirancang sebuah konsep antarmuka aplikasi bernama Z-ABSEN sebagai solusi untuk mendukung proses pencatatan kehadiran dengan cara digital dan real-time.Berfokus pada penyusunan tampilan dan pengalaman pengguna, informatif, serta mudah dioperasikan. Dengan memperhatikan kebutuhan pengguna sejak tahap perancangan, aplikasi Z-ABSEN diharapkan dapat menghadirkan pengalaman penggunaan yang lebih efektif dan intuitif. Oleh karena itu, paper ini membahas proses perancangan UI/UX aplikasi Z-ABSEN, mulai dari identifikasi kebutuhan pengguna, penyusunan struktur antarmuka, hingga rancangan tampilan aplikasi. Melalui perancangan tersebut, diharapkan dapat dihasilkan desain aplikasi yang tidak hanya menarik secara visual, tetapi juga mampu memberikan kemudahan dan kenyamanan bagi penggunanya.
+
+\section{Kajian Literatur}
+\subsection{User Interface}
+User Interface (UI) adalah bagian dari perancangan sistem yang menitikberatkan pada pengolahan tampilan visual serta susunan antarmuka sebagai jembatan interaksi antara pengguna dan perangkat lunak \cite{susilowati2025desain}. Perancangan ini melibatkan berbagai komponen grafis utama, mulai dari kombinasi warna, pemilihan jenis huruf, desain ikon, bentuk tombol, hingga pengaturan posisi elemen pada layar. Penataan komponen visual tersebut bertujuan menciptakan tampilan yang enak dipandang sekaligus mempermudah pengguna saat mengoperasikan setiap menu yang tersedia. 
+
+Keberhasilan sebuah aplikasi mobile sangat bergantung pada seberapa baik antarmuka tersebut dirancang untuk kenyamanan pengguna. Tampilan layar ponsel yang terlalu penuh atau penggunaan ikon yang membingungkan sering kali menghambat pengguna baru dalam memahami alur navigasi. Di sisi lain, pemilihan tipografi yang jelas, kombinasi warna yang nyaman di mata, serta tata letak yang teratur terbukti membantu pengguna mengenali cara kerja sistem secara lebih cepat \cite{susilowati2025desain}.
+
+Dalam perancangan aplikasi mobile Z-Absen untuk Zieda Bakery, prinsip UI diterapkan dengan menyusun tampilan antarmuka yang sederhana agar mudah dioperasikan oleh karyawan di berbagai bagian kerja. Penyusunan komponen inti pada layar, seperti penunjuk waktu kehadiran, peta mini lokasi cabang, formulir pengajuan cuti, dan kalender riwayat absensi, diatur secara proporsional. Melalui pengelompokan elemen yang rapi tersebut, setiap pengguna dapat langsung memahami fungsi tombol yang tersedia dan mencatat kehadiran hariannya dengan lancar.
+
+\subsection{User Experience}
+User Experience adalah bagaimana pengalam an pengguna dalam berinteraksi menggunakan produk ataupun jasa (Creative Business Jakarta. 2013). 
+
+\section{Metode Perancangan}
+Bagian ini menjelaskan tahapan perancangan UI/UX aplikasi Z-ABSEN. Proses perancangan dilakukan secara bertahap mulai dari identifikasi kebutuhan pengguna, penyusunan alur pengguna, pembuatan wireframe, desain antarmuka visual, hingga pembuatan prototype interaktif.
+
+\subsection{Identifikasi Kebutuhan Pengguna}
+Tahap awal dilakukan dengan mengidentifikasi kebutuhan pengguna terkait proses absensi digital. Kebutuhan diperoleh melalui wawancara kepada \textit{Human Resource} Zieda. Hasil identifikasi kebutuhan digunakan sebagai dasar penentuan fitur dan alur aplikasi.
+
+\begin{table}[htbp]
+\caption{Kebutuhan Pengguna Aplikasi Z-ABSEN}
+\label{tab:kebutuhan-pengguna}
+\begin{tabular}{p{0.8cm} p{3.2cm} p{3.2cm}}
+\hline
+No & Kebutuhan Pengguna & Keterangan \\
+\hline
+1 & Login Akun & Agar user bisa di identifikasi \\
+2 & Absensi masuk/pulang & Mencatat kehadiran secara digital \\
+3 & Riwayat absensi & Melihat rekap kehadiran \\
+4 & Pengajuan cuti/izin & Mengajukan izin atau cuti \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{User Flow}
+\textit{User flow} disusun untuk menggambarkan alur langkah pengguna dalam menggunakan aplikasi Z-ABSEN, mulai dari membuka aplikasi hingga menyelesaikan tugas tertentu seperti absensi atau melihat riwayat kehadiran. Diagram user flow membantu memastikan setiap proses memiliki alur yang jelas dan efisien.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\columnwidth]{figures/user-flow.png}
+\caption{User Flow Aplikasi Z-ABSEN.}
+\label{fig:user-flow}
+\end{figure}
+
+\subsection{Wireframe}
+Wireframe dibuat sebagai rancangan awal \textit{low-fidelity} untuk menentukan tata letak elemen antarmuka sebelum masuk ke desain visual. Wireframe berfokus pada struktur halaman, posisi tombol, navigasi, dan hierarki informasi.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\columnwidth]{figures/wireframe.png}
+\caption{Wireframe Aplikasi Z-ABSEN.}
+\label{fig:wireframe}
+\end{figure}
+
+\subsection{Desain Antarmuka (UI)}
+Tahap desain antarmuka dilakukan dengan membuat rancangan \textit{high-fidelity} menggunakan Figma. Desain mencakup pemilihan warna, tipografi, ikon, komponen tombol, serta konsistensi layout antar halaman. Dokumentasi desain disajikan dalam satu gambar yang memuat empat frame utama, yaitu Login, Dashboard, Absensi, dan Riwayat, agar keterkaitan antarhalaman terlihat utuh.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\columnwidth]{figures/ui-design-4-frame.png}
+\caption{Rancangan antarmuka Z-ABSEN dalam empat frame utama: Login, Dashboard, Absensi, dan Riwayat. \textit{Placeholder: ganti dengan satu gambar hasil export Figma yang memuat keempat frame sekaligus.}}
+\label{fig:ui-design-4-frame}
+\end{figure}
+
+\subsection{Prototype}
+Prototype interaktif dibuat untuk mensimulasikan alur penggunaan aplikasi sebelum tahap implementasi.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\columnwidth]{figures/prototype-figma.png}
+\caption{Dokumentasi Prototype Figma Z-ABSEN. \textit{Placeholder: ganti dengan screenshot prototype atau dokumentasi Figma.}}
+\label{fig:prototype-figma}
+\end{figure}
+
+\noindent\textbf{Tautan dokumentasi Figma/prototype:} \url{https://www.figma.com/proto/2ydh215YHo7cgwdpTFnhaa/P.-Mobile?node-id=2521-871&t=l95wEXjq41ou2uJO-1&scaling=min-zoom&content-scaling=fixed&page-id=2018%3A14238&starting-point-node-id=2521%3A875&show-proto-sidebar=1}.
+
+\section{Hasil dan Pembahasan}
+Bagian ini memaparkan hasil rancangan UI/UX aplikasi Z-ABSEN berdasarkan tahapan yang telah dilakukan. Pembahasan difokuskan pada hasil desain, alur penggunaan, serta kesesuaian rancangan dengan kebutuhan pengguna.
+
+\subsection{Hasil Rancangan Antarmuka}
+Jadi hasil rancangan yang telah kami bangun yaitu terdapat 6 desain utama yaitu 1 \textit{splash screen} dan 5 halaman lainnya yaitu Login, Absen, Izin, Kalender, Profil. Pastinya dengan flow yang sudah kami terapkan pada gambar \ref{fig:user-flow}.
+\subsection{Pembahasan}
+Dengan desain yang kami buat adalah membuat dari berbagai kalangan karyawan mulai dari muda sampai tua, jadi diharapkan dengan tombol yang kontras dan informatif, sehingga user tidak kebingungan dalam mengoprasikan aplikasi. Kami juga mengedepankan familiaritas ikon agar user tau maksud dari fitur yang akan di gunakan.
+\subsection{Keterbatasan dan Saran}
+Untuk saat ini kami hanya berfokuskan terhadap fungsionalitas dan juga UI/UX yang mudah di pahami oleh berbagai kalangan, jadi ketika kami menggunakan desain yang lebih kreatif dan inovatif di takutkan akan membuat user kebingungan. Saran untuk selanjutnya adalah memperkembangkan aplikasi sesuai dengan tujuannya, memastikan bukan hanya UI/UX juga tetapi integrasi \textit{backend} dan juga logika aplikasi di dalamnya harus berjalan sesuai dengan \textit{user flow}.
+
+\printbibliography
+
+\end{document}
+

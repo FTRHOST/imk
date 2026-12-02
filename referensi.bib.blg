@@ -1,0 +1,5 @@
+[0] Config.pm:344> INFO - This is Biber 2.23
+[0] Config.pm:347> INFO - Logfile is 'referensi.bib.blg'
+[69] biber:357> INFO - === Wed Dec  2, 2026, 09:44:43
+[96] Utils.pm:488> ERROR - Cannot find control file 'referensi.bib.bcf'! - Did latex run successfully on your .tex file before you ran biber?
+[97] Biber.pm:138> INFO - ERRORS: 1

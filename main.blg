@@ -1,0 +1,19 @@
+[0] Config.pm:344> INFO - This is Biber 2.23
+[0] Config.pm:347> INFO - Logfile is 'main.blg'
+[185] biber:357> INFO - === Wed Dec  2, 2026, 16:54:54
+[257] Biber.pm:434> INFO - Reading 'main.bcf'
+[421] Biber.pm:1017> INFO - Found 2 citekeys in bib section 0
+[462] Biber.pm:4489> INFO - Processing section 0
+[482] Biber.pm:4682> INFO - Looking for bibtex file 'referensi.bib' for section 0
+[484] bibtex.pm:1752> INFO - LaTeX decoding ...
+[491] bibtex.pm:1558> INFO - Found BibTeX data source 'referensi.bib'
+[580] UCollate.pm:95> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
+[580] UCollate.pm:95> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[581] Biber.pm:4328> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
+[581] Biber.pm:4334> INFO - No sort tailoring available for locale 'indonesian'
+[601] UCollate.pm:95> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
+[601] UCollate.pm:95> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[602] Biber.pm:4328> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
+[602] Biber.pm:4334> INFO - No sort tailoring available for locale 'indonesian'
+[607] bbl.pm:707> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[611] bbl.pm:810> INFO - Output to main.bbl
