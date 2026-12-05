@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.12.2)  2 DEC 2026 17:22
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.12.2)  5 DEC 2026 19:44
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1200,29 +1200,34 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf-dist/fonts/enc/dvips/base/8r.enc}
 
 
-]
-<figures/user-flow.png, id=75, 1233.60875pt x 534.99875pt>
+] [2]
+<figures/user-flow.png, id=111, 1233.60875pt x 534.99875pt>
 File: figures/user-flow.png Graphic file (type png)
 <use figures/user-flow.png>
-Package pdftex.def Info: figures/user-flow.png  used on input line 120.
+Package pdftex.def Info: figures/user-flow.png  used on input line 144.
 (pdftex.def)             Requested size: 229.1471pt x 99.37321pt.
-<figures/wireframe.png, id=77, 1103.12125pt x 589.20125pt>
+<figures/wireframe.png, id=113, 1103.12125pt x 589.20125pt>
 File: figures/wireframe.png Graphic file (type png)
 <use figures/wireframe.png>
-Package pdftex.def Info: figures/wireframe.png  used on input line 130.
+Package pdftex.def Info: figures/wireframe.png  used on input line 154.
 (pdftex.def)             Requested size: 229.1471pt x 122.38733pt.
- [2]
-<figures/ui-design-4-frame.png, id=85, 765.86125pt x 303.1325pt>
+ [3 <./figures/user-flow.png>]
+<figures/design-system.jpg, id=126, 572.89032pt x 655.69969pt>
+File: figures/design-system.jpg Graphic file (type jpg)
+<use figures/design-system.jpg>
+Package pdftex.def Info: figures/design-system.jpg  used on input line 166.
+(pdftex.def)             Requested size: 229.1471pt x 262.27522pt.
+<figures/ui-design-4-frame.png, id=127, 765.86125pt x 303.1325pt>
 File: figures/ui-design-4-frame.png Graphic file (type png)
 <use figures/ui-design-4-frame.png>
-Package pdftex.def Info: figures/ui-design-4-frame.png  used on input line 140.
+Package pdftex.def Info: figures/ui-design-4-frame.png  used on input line 174.
 (pdftex.def)             Requested size: 229.1471pt x 90.6953pt.
-<figures/prototype-figma.png, id=86, 960.58875pt x 449.68pt>
+<figures/prototype-figma.png, id=128, 960.58875pt x 449.68pt>
 File: figures/prototype-figma.png Graphic file (type png)
 <use figures/prototype-figma.png>
-Package pdftex.def Info: figures/prototype-figma.png  used on input line 149.
+Package pdftex.def Info: figures/prototype-figma.png  used on input line 183.
 (pdftex.def)             Requested size: 229.1471pt x 107.2667pt.
- [3 <./figures/user-flow.png> <./figures/wireframe.png> <./figures/ui-design-4-frame.png> <./figures/prototype-figma.png>] [4
+ [4 <./figures/wireframe.png> <./figures/design-system.jpg> <./figures/ui-design-4-frame.png> <./figures/prototype-figma.png>] [5
 
 ] (./main.aux)
  ***********
@@ -1230,24 +1235,24 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 8BB0120EA3067861AB3E15F0B1E403C2;1932.
+(rerunfilecheck)             Checksum: 0237CBA12A5884F7AAAF00E52D55BFE2;2470.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 33921 strings out of 469515
- 636199 string characters out of 5470807
- 1587664 words of memory out of 5000000
- 62027 multiletter control sequences out of 15000+600000
+ 33971 strings out of 469515
+ 637335 string characters out of 5470807
+ 1587939 words of memory out of 5000000
+ 62065 multiletter control sequences out of 15000+600000
  676315 words of font info for 107 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  99i,11n,118p,1478b,7043s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/share/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/share/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (4 pages, 294609 bytes).
+Output written on main.pdf (5 pages, 378372 bytes).
 PDF statistics:
- 139 PDF objects out of 1000 (max. 8388607)
- 115 compressed objects within 2 object streams
- 27 named destinations out of 1000 (max. 500000)
- 145 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 184 PDF objects out of 1000 (max. 8388607)
+ 158 compressed objects within 2 object streams
+ 39 named destinations out of 1000 (max. 500000)
+ 174 words of extra memory for PDF output out of 10000 (max. 10000000)
 

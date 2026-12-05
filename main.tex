@@ -86,10 +86,34 @@ User Interface (UI) adalah bagian dari perancangan sistem yang menitikberatkan p
 
 Keberhasilan sebuah aplikasi mobile sangat bergantung pada seberapa baik antarmuka tersebut dirancang untuk kenyamanan pengguna. Tampilan layar ponsel yang terlalu penuh atau penggunaan ikon yang membingungkan sering kali menghambat pengguna baru dalam memahami alur navigasi. Di sisi lain, pemilihan tipografi yang jelas, kombinasi warna yang nyaman di mata, serta tata letak yang teratur terbukti membantu pengguna mengenali cara kerja sistem secara lebih cepat \cite{susilowati2025desain}.
 
-Dalam perancangan aplikasi mobile Z-Absen untuk Zieda Bakery, prinsip UI diterapkan dengan menyusun tampilan antarmuka yang sederhana agar mudah dioperasikan oleh karyawan di berbagai bagian kerja. Penyusunan komponen inti pada layar, seperti penunjuk waktu kehadiran, peta mini lokasi cabang, formulir pengajuan cuti, dan kalender riwayat absensi, diatur secara proporsional. Melalui pengelompokan elemen yang rapi tersebut, setiap pengguna dapat langsung memahami fungsi tombol yang tersedia dan mencatat kehadiran hariannya dengan lancar.
+Dalam perancangan aplikasi mobile Z-ABSEN untuk Zieda, prinsip UI diterapkan dengan menyusun tampilan antarmuka yang sederhana agar mudah dioperasikan oleh karyawan dari berbagai usia. Penyusunan komponen inti pada layar, seperti informasi waktu presensi, formulir pengajuan izin atau cuti, kalender riwayat kehadiran, hingga profil pengguna, diatur secara proporsional. Melalui pengelompokan elemen yang rapi serta penggunaan tombol yang kontras, setiap pengguna dapat langsung memahami fungsi menu yang tersedia dan mencatat kehadiran hariannya dengan lancar.
 
 \subsection{User Experience}
-User Experience adalah bagaimana pengalam an pengguna dalam berinteraksi menggunakan produk ataupun jasa (Creative Business Jakarta. 2013). 
+User Experience (UX) mencakup keseluruhan persepsi, respons, dan pengalaman yang dirasakan pengguna saat berinteraksi dengan suatu aplikasi atau produk digital \cite{susilowati2025desain}. Pembahasan mengenai UX tidak hanya terbatas pada keindahan tampilan visual, tetapi juga menitikberatkan pada tingkat kemudahan penggunaan, kejelasan fungsi fitur, efektivitas alur navigasi, serta rasa nyaman selama mengoperasikan sistem. Tujuan utama dari perancangan UX adalah menghadirkan pengalaman yang positif dan memuaskan agar pengguna merasa terbantu dalam menyelesaikan tugasnya \cite{pratama2024analisis}.
+
+Dalam pengembangan sistem absensi karyawan berbasis seluler, kualitas UX sangat memengaruhi kelancaran aktivitas kerja sehari-hari. Sistem dengan alur yang rumit atau respons navigasi yang lambat dapat menghambat proses pencatatan kehadiran dan menurunkan efisiensi operasional perusahaan. Sebaliknya, perancangan UX yang tepat akan menghasilkan alur interaksi yang ringkas, mudah dipelajari oleh berbagai kalangan pengguna, serta dapat diandalkan dalam berbagai kondisi penggunaan \cite{susilowati2025desain, pratama2024analisis}.
+
+Pada perancangan aplikasi mobile Z-ABSEN di Zieda, penerapan konsep UX difokuskan pada penyederhanaan alur kerja pengguna dari awal hingga akhir. Proses presensi harian dirancang agar dapat diselesaikan dalam beberapa langkah singkat, mulai dari masuk ke akun, melakukan pencatatan absensi masuk atau pulang, hingga memantau riwayat kehadiran pada kalender. Selain itu, penyediaan fitur pengajuan cuti atau izin secara mandiri bertujuan memberikan kenyamanan serta efisiensi waktu bagi karyawan maupun bagian \textit{Human Resource} dalam mengelola administrasi kehadiran.
+
+\subsection{Design Thinking}
+Design Thinking adalah pendekatan atau kerangka kerja yang berfokus pada penyelesaian masalah secara berpusat kepada pengguna (\textit{human-centered}) melalui proses pemahaman yang mendalam terhadap kebutuhan serta sudut pandang mereka \cite{susilowati2025desain}. Pendekatan ini memandu perancang untuk mengeksplorasi berbagai alternatif solusi secara kreatif melalui lima tahapan utama yang bersifat berulang, yaitu:
+
+\begin{enumerate}
+    \item \textbf{Empathize}: Tahap awal untuk memahami emosi, kebutuhan, dan sudut pandang pengguna secara langsung melalui observasi atau wawancara \cite{susilowati2025desain}.
+    \item \textbf{Define}: Proses menganalisis temuan dari tahap empati untuk mendefinisikan masalah inti yang akan diselesaikan, yang nantinya menjadi landasan perancangan \cite{hanafi2025perancangan}.
+    \item \textbf{Ideate}: Tahap pengumpulan dan penghasilan berbagai alternatif ide solusi kreatif melalui proses curah gagasan (\textit{brainstorming}) \cite{pratama2024analisis}.
+    \item \textbf{Prototype}: Tahap penerjemahan ide solusi kedalam bentuk rancangan awal atau purwarupa interaktif yang dapat diuji coba \cite{hidayat2025perancangan}.
+    \item \textbf{Test}: Tahap pengujian purwarupa kepada pengguna untuk mengevaluasi efektivitas sistem dan mengumpulkan umpan balik perbaikan \cite{pratama2024analisis}.
+\end{enumerate}
+
+Pada proyek perancangan aplikasi mobile Z-ABSEN di Zieda, penerapan tahapan \textit{Design Thinking} ini diwujudkan melalui identifikasi langsung kendala presensi manual, penyusunan alur kerja, hingga pembuatan purwarupa antarmuka yang solutif bagi karyawan \cite{hanafi2025perancangan, pratama2024analisis}.
+
+\subsection{Arsitektur dan Fitur Sistem Absensi Mobile}
+Perancangan aplikasi pencatatan kehadiran berbasis seluler menuntut adanya keselarasan antara kebutuhan fungsional pengguna dan ketersediaan fitur di dalam sistem \cite{hidayat2025perancangan}. Berdasarkan tinjauan literatur mengenai pengembangan sistem absensi \textit{real-time}, efektivitas operasional sangat ditentukan oleh kemudahan aksesibilitas serta keakuratan data yang dikelola secara terpusat. Setiap fungsi yang disematkan pada perangkat lunak harus dirancang untuk memecahkan hambatan nyata yang sering dihadapi oleh tenaga kerja di lapangan.
+
+Dalam implementasinya, integrasi pencatatan waktu digital serta pemantauan riwayat kehadiran terbukti mampu meningkatkan validitas data absensi secara \textit{real-time} \cite{hidayat2025perancangan}. Fitur verifikasi dan pencatatan yang terstruktur membantu meminimalkan risiko kesalahan pendataan yang kerap terjadi pada sistem manual. Selain itu, penyediaan modul tambahan seperti pengajuan cuti atau izin dirancang untuk mempermudah proses administrasi harian antara karyawan dan pihak manajemen.
+
+Pada pengembangan aplikasi mobile Z-ABSEN di Zieda, susunan fitur dirancang secara khusus untuk menjawab kebutuhan operasional perusahaan \cite{hidayat2025perancangan}. Fitur utama yang disediakan mencakup halaman masuk akun untuk identifikasi pengguna, menu pencatatan absensi masuk dan pulang, kalender riwayat kehadiran, formulir pengajuan izin atau cuti, serta pengaturan profil. Melalui integrasi seluruh komponen tersebut, pengelolaan absensi harian dapat berjalan lebih tertib, transparan, dan efisien.
 
 \section{Metode Perancangan}
 Bagian ini menjelaskan tahapan perancangan UI/UX aplikasi Z-ABSEN. Proses perancangan dilakukan secara bertahap mulai dari identifikasi kebutuhan pengguna, penyusunan alur pengguna, pembuatan wireframe, desain antarmuka visual, hingga pembuatan prototype interaktif.
@@ -134,6 +158,16 @@ Wireframe dibuat sebagai rancangan awal \textit{low-fidelity} untuk menentukan t
 
 \subsection{Desain Antarmuka (UI)}
 Tahap desain antarmuka dilakukan dengan membuat rancangan \textit{high-fidelity} menggunakan Figma. Desain mencakup pemilihan warna, tipografi, ikon, komponen tombol, serta konsistensi layout antar halaman. Dokumentasi desain disajikan dalam satu gambar yang memuat empat frame utama, yaitu Login, Dashboard, Absensi, dan Riwayat, agar keterkaitan antarhalaman terlihat utuh.
+
+\subsection{Desain Sistem}
+Berikut adalah desain sistem yang telah kami rancang untuk menyusun UI. Berikut adalah gambarnya \ref{fig:design-system}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\columnwidth]{figures/design-system.jpg}
+\caption{Desain sistem Z-ABSEN}
+\label{fig:design-system}
+\end{figure}
+
 
 \begin{figure}[htbp]
 \centering

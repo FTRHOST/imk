@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber main"] 1796205292.42656 "main.bcf" "main.bbl" "main" 1796206977.10093 0
-  "main.bcf" 1796206976.73916 134171 d6a899fbee4df24aba14bceaef74ad93 "pdflatex"
-  "referensi.bib" 1796144816.06041 609 6da02547f1a45e43ab0b1e82168bafac ""
+["biber main"] 1796474573.99332 "main.bcf" "main.bbl" "main" 1796474656.82992 0
+  "main.bcf" 1796474656.49755 135309 86eec270ea9df29c165b28849ffc37e1 "pdflatex"
+  "referensi.bib" 1796474632.50047 1430 b0e485291a0d8418e6f7b57fee543abf ""
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1796206973.2342 "main.tex" "main.pdf" "main" 1796206977.10179 0
+["pdflatex"] 1796474653.38238 "main.tex" "main.pdf" "main" 1796474656.8306 0
   "/usr/share/texmf-dist/fonts/enc/dvips/base/8r.enc" 1775415801 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/share/texmf-dist/fonts/tfm/adobe/times/ptmb7t.tfm" 1775415801 2172 fd0c924230362ff848a33632ed45dc23 ""
   "/usr/share/texmf-dist/fonts/tfm/adobe/times/ptmb8r.tfm" 1775415801 4524 6bce29db5bc272ba5f332261583fee9c ""
@@ -212,15 +212,16 @@
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1796144606 325445 e037c2d0d08ad8cbac81cfa7969967b5 ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1796147668 3084559 bd70ac89e1f43475c210652e7c718b23 ""
   "apa7.cls" 1796146796.79201 60974 9dadd70e1d2a332ece91db8355c08355 ""
+  "figures/design-system.jpg" 1796472966.59165 77627 f44d26df04cb81ff14243b3cc508913c ""
   "figures/prototype-figma.png" 1796204961.55722 106717 171e9c7f15c714497acb287fa2e3a5b6 ""
   "figures/ui-design-4-frame.png" 1796204559.09734 62834 eb4b2d58b74a6980491e69193c2f9dbb ""
   "figures/user-flow.png" 1796199023.1704 30464 c39861b317d1c394ae2656d16176fe96 ""
   "figures/wireframe.png" 1796200587.79015 51266 44d0c7d9e09f5f429e480814f82c61ab ""
-  "main.aux" 1796206976.72016 4287 af54df56125deb3b1e10ee3f12495b1b "pdflatex"
-  "main.bbl" 1796205294.74082 7870 a0a27d9ec032e12a934fcc189e849d1f "biber main"
-  "main.out" 1796206976.73216 1932 8bb0120ea3067861ab3e15f0b1e403c2 "pdflatex"
-  "main.run.xml" 1796206976.7442 2426 0db1b022d73f9e318209b9af30f0c25e "pdflatex"
-  "main.tex" 1796206973.11505 14267 28971d30a68eb6711688680d6de1072e ""
+  "main.aux" 1796474656.48655 7359 585540d461ee86bb16a08b83c835c02d "pdflatex"
+  "main.bbl" 1796474650.94053 15484 e77fa78bd41138ae8b8afc2ba018cd93 "biber main"
+  "main.out" 1796474656.49355 2470 0237cba12a5884f7aaaf00e52d55bfe2 "pdflatex"
+  "main.run.xml" 1796474656.5006 2426 0db1b022d73f9e318209b9af30f0c25e "pdflatex"
+  "main.tex" 1796474569.10258 19506 a999bea336ea1c275e460d52cf6708de ""
   (generated)
   "main.aux"
   "main.bcf"

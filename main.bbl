@@ -63,6 +63,94 @@
       \field{pages}{4665\bibrangedash 4671}
       \range{pages}{7}
     \endentry
+    \entry{hidayat2025perancangan}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=8abde4fb99568e388207ee820fd7a998}{%
+           family={Hidayat},
+           familyi={H\bibinitperiod},
+           given={Wahyu},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a5b605a5a2afdd9dae3d3d8df4184f5d}{%
+           family={Ba’a},
+           familyi={B\bibinitperiod},
+           given={Fajar\bibnamedelima Alim},
+           giveni={F\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=debed3c94264350f28e55dde7973b240}{%
+           family={Prasetio},
+           familyi={P\bibinitperiod},
+           given={Oki},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=88c78d37468e2fc53e70302f10f60a9a}{%
+           family={Haryono},
+           familyi={H\bibinitperiod},
+           given={Wasis},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{adb8f176e7a89a2fea5d6111660b9c56}
+      \strng{fullhash}{c1a9d307d46407d75ba055a4a6b1b209}
+      \strng{fullhashraw}{c1a9d307d46407d75ba055a4a6b1b209}
+      \strng{bibnamehash}{c1a9d307d46407d75ba055a4a6b1b209}
+      \strng{authorbibnamehash}{c1a9d307d46407d75ba055a4a6b1b209}
+      \strng{authornamehash}{adb8f176e7a89a2fea5d6111660b9c56}
+      \strng{authorfullhash}{c1a9d307d46407d75ba055a4a6b1b209}
+      \strng{authorfullhashraw}{c1a9d307d46407d75ba055a4a6b1b209}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Switch: Jurnal Sains dan Teknologi Informasi}
+      \field{number}{1}
+      \field{title}{perancangan sistem aplikasi absensi real time untuk meningkatkan efisiensi manajemen kehadiran PT. Asia Sinergi Solusindo}
+      \field{volume}{3}
+      \field{year}{2025}
+      \field{pages}{37\bibrangedash 48}
+      \range{pages}{12}
+    \endentry
+    \entry{pratama2024analisis}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5d66930a9d70d93b75fd349e9ca60d07}{%
+           family={Pratama},
+           familyi={P\bibinitperiod},
+           given={Rizky},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2ddb9f2775ebead0f1f8db08dfee383f}{%
+           family={Santoso},
+           familyi={S\bibinitperiod},
+           given={Budi},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \strng{fullhash}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \strng{fullhashraw}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \strng{bibnamehash}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \strng{authorbibnamehash}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \strng{authornamehash}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \strng{authorfullhash}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \strng{authorfullhashraw}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Jurnal Teknologi dan Sistem Informasi}
+      \field{number}{1}
+      \field{title}{Analisis Usability dan User Experience pada Aplikasi Mobile Absensi Karyawan Menggunakan Metode Heuristic Evaluation}
+      \field{volume}{10}
+      \field{year}{2024}
+      \field{pages}{45\bibrangedash 56}
+      \range{pages}{12}
+    \endentry
     \entry{susilowati2025desain}{article}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=cb239726f16a8ba98320f41a0c1a3a2c}{%
@@ -146,6 +234,94 @@
       \field{year}{2025}
       \field{pages}{4665\bibrangedash 4671}
       \range{pages}{7}
+    \endentry
+    \entry{hidayat2025perancangan}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=8abde4fb99568e388207ee820fd7a998}{%
+           family={Hidayat},
+           familyi={H\bibinitperiod},
+           given={Wahyu},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a5b605a5a2afdd9dae3d3d8df4184f5d}{%
+           family={Ba’a},
+           familyi={B\bibinitperiod},
+           given={Fajar\bibnamedelima Alim},
+           giveni={F\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=debed3c94264350f28e55dde7973b240}{%
+           family={Prasetio},
+           familyi={P\bibinitperiod},
+           given={Oki},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=88c78d37468e2fc53e70302f10f60a9a}{%
+           family={Haryono},
+           familyi={H\bibinitperiod},
+           given={Wasis},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{adb8f176e7a89a2fea5d6111660b9c56}
+      \strng{fullhash}{c1a9d307d46407d75ba055a4a6b1b209}
+      \strng{fullhashraw}{c1a9d307d46407d75ba055a4a6b1b209}
+      \strng{bibnamehash}{c1a9d307d46407d75ba055a4a6b1b209}
+      \strng{authorbibnamehash}{c1a9d307d46407d75ba055a4a6b1b209}
+      \strng{authornamehash}{adb8f176e7a89a2fea5d6111660b9c56}
+      \strng{authorfullhash}{c1a9d307d46407d75ba055a4a6b1b209}
+      \strng{authorfullhashraw}{c1a9d307d46407d75ba055a4a6b1b209}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Switch: Jurnal Sains dan Teknologi Informasi}
+      \field{number}{1}
+      \field{title}{perancangan sistem aplikasi absensi real time untuk meningkatkan efisiensi manajemen kehadiran PT. Asia Sinergi Solusindo}
+      \field{volume}{3}
+      \field{year}{2025}
+      \field{pages}{37\bibrangedash 48}
+      \range{pages}{12}
+    \endentry
+    \entry{pratama2024analisis}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5d66930a9d70d93b75fd349e9ca60d07}{%
+           family={Pratama},
+           familyi={P\bibinitperiod},
+           given={Rizky},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2ddb9f2775ebead0f1f8db08dfee383f}{%
+           family={Santoso},
+           familyi={S\bibinitperiod},
+           given={Budi},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \strng{fullhash}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \strng{fullhashraw}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \strng{bibnamehash}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \strng{authorbibnamehash}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \strng{authornamehash}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \strng{authorfullhash}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \strng{authorfullhashraw}{ba051c8e33bdf98e9ab03ee85edf4d72}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Jurnal Teknologi dan Sistem Informasi}
+      \field{number}{1}
+      \field{title}{Analisis Usability dan User Experience pada Aplikasi Mobile Absensi Karyawan Menggunakan Metode Heuristic Evaluation}
+      \field{volume}{10}
+      \field{year}{2024}
+      \field{pages}{45\bibrangedash 56}
+      \range{pages}{12}
     \endentry
     \entry{susilowati2025desain}{article}{}{}
       \name{author}{2}{}{%
